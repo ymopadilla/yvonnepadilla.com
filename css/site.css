@@ -328,3 +328,17 @@ a:hover { color: var(--violet-ink); }
   .phase-labels .phase-verbs { font-size: 24px; }
   .phase-labels .phase-verbs > span { display: inline; }
 }
+
+/* --- Phase A: method, offers, outcomes --- */
+.realization { font-size: 24px; margin-top: 16px; }
+.offers .offer .service-title { display: flex; flex-direction: column; gap: 6px; }
+.offer-price { font-family: var(--sans); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--violet-deep); }
+.offer-link { display: inline-block; margin-top: 10px; font-weight: 700; }
+.more-hands { margin-top: 48px; max-width: 760px; }
+.more-hands h3 { font-family: var(--serif); font-size: 26px; font-weight: 600; margin-bottom: 8px; }
+.more-hands p { color: var(--body); }
+.outcomes { margin-top: 40px; }
+.outcomes .step p:not(.phase-name) { font-size: 19px; }
+.about-role { margin-top: 12px; font-size: 14px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--violet-deep); line-height: 1.7; }
+.cta-band .label { margin-bottom: 12px; }
+.about-role { margin-bottom: 24px; }
