@@ -31,6 +31,8 @@ Yvonne Padilla's consulting site: Leadership Consultant & Organizational Strateg
 If you add or remove a service, update `privacy.html` in the same change.
 
 ## Where to update common things
+- **Pricing rule (Dec 2026):** no prices on the site. Every offer says "quoted after a conversation" (or its own price line). Public copy says "advanced technologies" or "new technology," never "AI."
+- **Clarity Session card:** built and hidden on `working-together.html` (`#clarity-session`). Not in the JSON-LD. Show it only if Yvonne decides to publish it.
 - **ROOTS Assessment scope and price:** `roots-assessment.html` (scope paragraph, "what's included," facts row, FAQ), the ROOTS preview on `index.html`, *and* the JSON-LD `hasOfferCatalog` in `index.html`. Keep them matching.
 - **Other services:** `working-together.html` and the JSON-LD offer list in `index.html`.
 - **FAQ:** split by topic across `roots-assessment.html`, `working-together.html`, and `about.html`. Cost and timeline answers must match the ROOTS page.
