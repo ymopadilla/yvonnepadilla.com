@@ -31,8 +31,8 @@ Yvonne Padilla's consulting site: Leadership Consultant & Organizational Strateg
 If you add or remove a service, update `privacy.html` in the same change.
 
 ## Where to update common things
-- **Pricing rule (Jan 2027):** only the Clarity Session shows a price ($997, once it launches). Every other offer says "quoted after a conversation" (or its own price line). No public ROOTS price. Public copy says "advanced technologies" or "new technology," never "AI."
-- **Clarity Session ($997):** shown on `working-together.html` (`#clarity-session`) and in the JSON-LD offer list. Paid by check or direct deposit after a conversation; no online payment link.
+- **Pricing rule (Dec 2026):** no prices on the site. Every offer says "quoted after a conversation" (or its own price line). Public copy says "advanced technologies" or "new technology," never "AI."
+- **Clarity Session card:** built and hidden on `working-together.html` (`#clarity-session`). Not in the JSON-LD. Show it only if Yvonne decides to publish it.
 - **ROOTS Assessment scope and price:** `roots-assessment.html` (scope paragraph, "what's included," facts row, FAQ), the ROOTS preview on `index.html`, *and* the JSON-LD `hasOfferCatalog` in `index.html`. Keep them matching.
 - **Other services:** `working-together.html` and the JSON-LD offer list in `index.html`.
 - **FAQ:** split by topic across `roots-assessment.html`, `working-together.html`, and `about.html`. Cost and timeline answers must match the ROOTS page.
